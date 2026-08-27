@@ -1,16 +1,16 @@
-## Hi there 👋
+### Zeno Koenigs
 
-<!--
-**zebrazeeb/zebrazeeb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative technologist and forward-deployed design engineer, based in Amsterdam.
 
-Here are some ideas to get you started:
+I go into complex organisations, work out how they actually get things done, redesign the workflow, and build the tools to prove it. Fast, with AI-assisted tooling, instead of waiting on a dev team.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What I'm building**
+
+- [Motition](https://motition.com) — a synthetic persona platform on a node-based system that builds personas from psychology instead of demographics, for the phase before real research. Designed and built solo.
+- AI-powered content and design production pipelines at Accenture Song, rebuilding how large teams produce work at global scale.
+
+Most of my repos are private (client and product work), so this profile is quiet on purpose. The working things live here:
+
+- Portfolio — [zenokoenigs.com](https://zenokoenigs.com)
+- LinkedIn — [in/zenokoenigs](https://www.linkedin.com/in/zenokoenigs)
+- Live tool — [motition.com](https://motition.com)
